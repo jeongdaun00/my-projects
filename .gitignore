@@ -5,8 +5,10 @@
 # Swift Package Manager build output
 **/.build/
 
-# built macOS app bundles (regenerate via package_app.sh)
+# built macOS app bundles (regenerate via package_app.sh) and disk images
 **/*.app/
+**/*.dmg
+**/dmg-staging/
 
 # local Claude Code permission settings (machine-specific)
 **/.claude/settings.local.json
