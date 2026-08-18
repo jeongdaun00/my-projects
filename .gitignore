@@ -1,3 +1,12 @@
-node_modules/
-dist/
-.DS_Store
+**/node_modules/
+**/dist/
+**/.DS_Store
+
+# Swift Package Manager build output
+**/.build/
+
+# built macOS app bundles (regenerate via package_app.sh)
+**/*.app/
+
+# local Claude Code permission settings (machine-specific)
+**/.claude/settings.local.json

@@ -4,4 +4,5 @@
 
 ## 프로젝트 목록
 
-- [`PongOverlayElectron`](./PongOverlayElectron) — 화면 위에 뜨는 투명 오버레이 Pong 게임 (Electron, macOS/Windows 크로스플랫폼). Windows용 설치파일은 GitHub Actions로 자동 빌드됩니다. 자세한 내용은 [PongOverlayElectron/README.md](./PongOverlayElectron/README.md) 참고.
+- [`PongOverlayMac`](./PongOverlayMac) — 화면 위에 뜨는 투명 오버레이 Pong 게임 원본 (Swift + SpriteKit/AppKit, macOS 전용). ⌥+Space로 오버레이 토글, F5로 언제든 처음부터 재시작.
+- [`PongOverlayElectron`](./PongOverlayElectron) — 위 macOS 전용 게임을 Electron으로 재구현한 크로스플랫폼 버전 (macOS/Windows). Windows용 설치파일은 GitHub Actions로 자동 빌드됩니다. 자세한 내용은 [PongOverlayElectron/README.md](./PongOverlayElectron/README.md) 참고.
