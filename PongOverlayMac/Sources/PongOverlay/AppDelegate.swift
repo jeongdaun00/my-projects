@@ -24,7 +24,7 @@ func checkAccessibilityPermission() {
     let options: NSDictionary = [promptKey: true]
     let trusted = AXIsProcessTrustedWithOptions(options)
     if !trusted {
-        print("⚠️ 전역 단축키(⌥+Space)를 쓰려면 시스템 설정 > 개인정보 보호 및 보안 > 손쉬운 사용(또는 입력 모니터링)에서 이 앱에 권한을 허용해주세요.")
+        print("⚠️ 전역 단축키(-와 = 동시에)를 쓰려면 시스템 설정 > 개인정보 보호 및 보안 > 손쉬운 사용(또는 입력 모니터링)에서 이 앱에 권한을 허용해주세요.")
     }
 }
 
