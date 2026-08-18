@@ -1,0 +1,31 @@
+{
+  "name": "pong-overlay",
+  "version": "1.0.0",
+  "description": "Cross-platform transparent overlay Pong game (macOS + Windows)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:mac": "electron-builder --mac",
+    "build:win": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.pongoverlay.app",
+    "productName": "Pong Overlay",
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*"
+    ],
+    "mac": {
+      "target": "dmg",
+      "category": "public.app-category.games"
+    },
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
